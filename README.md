@@ -55,7 +55,7 @@ The dataset was **prepared/created** especially for this project and contains sa
 
 ## Technologies:
 
-The project was created with: 
+The project was created with:  
 
 -	SQL (**T-SQL**), 
 -	Microsoft SQL Server (**SQL Server Management Studio**). 
